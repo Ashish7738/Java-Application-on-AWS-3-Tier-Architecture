@@ -1,3 +1,1 @@
-Keep simple
-Reviewed approach
-Consider edge cases
+Note: performance implications
