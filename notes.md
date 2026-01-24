@@ -1,1 +1,2 @@
 Small improvement
+Minor polish
