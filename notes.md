@@ -1,1 +1,1 @@
-Recheck assumptions
+Keep simple
