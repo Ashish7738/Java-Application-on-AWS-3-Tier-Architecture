@@ -5,3 +5,4 @@ Try alternative approach
 Note: performance implications
 Testing needed
 Cross-reference
+Refactor candidate
