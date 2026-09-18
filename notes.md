@@ -8,3 +8,4 @@ Cross-reference
 Refactor candidate
 Add comment
 Refactor candidate
+Note: performance implications
